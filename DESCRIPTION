@@ -1,0 +1,24 @@
+Package: iceR
+Title: Intercurrent Events (ICE) Causal Inference Estimators
+Version: 1.0.0
+Authors@R: 
+    person("Sizhu", "Lu", , "sizhulu@berkeley.edu", role = c("aut", "cre"))
+Description: Provides causal inference estimators for analyzing clinical trial 
+    data with intercurrent events (ICE). Implements four estimation methods:
+    outcome model estimator, inverse probability weighting estimator, 
+    augmented (AIPW) estimator, and efficient influence function (EIF) estimator.
+    Includes utilities for propensity score estimation, survival modeling, 
+    and outcome prediction using Cox proportional hazards and GLM models.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Imports:
+    dplyr,
+    tidyr,
+    reshape2,
+    survival,
+    stats
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
