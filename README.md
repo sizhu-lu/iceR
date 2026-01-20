@@ -5,10 +5,17 @@ An R package for estimating Average Treatment Effects (ATE) with intercurrent ev
 ## Installation
 
 ```r
-# Install from local directory using devtools
+# Install devtools if not already installed
+install.packages("devtools")
+library(devtools)
+
+# Method 1: Install the package from GitHub
+devtools::install_github("sizhu-lu/iceR")
+
+# Method 2: Install from local directory using devtools
 devtools::install("/path/to/iceR")
 
-# Or during development, source the files directly:
+# Method 3: Or during development, source the files directly:
 source("R/utils.R")
 source("R/estimators.R")
 ```
