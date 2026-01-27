@@ -50,7 +50,7 @@ The package provides four ATE estimators:
 | Estimator | Function | Description |
 |-----------|----------|-------------|
 | Outcome Model | `outcome_model_estimator()` | Uses outcome regression and survival probabilities |
-| IPW | `weighting_model_estimator()` | Inverse probability weighting with propensity scores |
+| IPW | `weighting_model_estimator()` | Inverse probability weighting with propensity scores and censoring probabilities |
 | AIPW | `augmented_estimator()` | Conditionally doubly robust, combines outcome and IPW |
 | EIF | `eif_estimator()` | Efficient influence function, achieves efficiency bound |
 
