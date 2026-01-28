@@ -1,4 +1,4 @@
-# ieR: Causal Inference Estimation with Intercurrent Events (IEs)
+# ieR: Causal Estimation with Intercurrent Events (IEs)
 
 An R package for estimating causal effects with intercurrent events (IEs). The package implements four estimation methods.
 
